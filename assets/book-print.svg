@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 206 230">
+  <defs>
+    <pattern id="lines" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M0 8h16" stroke="#17171a" stroke-width="3"/>
+    </pattern>
+  </defs>
+  <g transform="rotate(14 103 115)" fill="#17171a" stroke="#17171a" stroke-linejoin="round">
+    <path d="M29 31H163L176 47V192L161 207H29Z" stroke="#fff8df" stroke-width="12"/>
+    <path d="M32 35H159V192H32Z" fill="#fff8df" stroke-width="6"/>
+    <path d="M50 59H146V178H50Z" fill="url(#lines)" stroke="none"/>
+    <path d="M19 52H43M19 82H43M19 112H43M19 142H43M19 172H43" stroke-width="11" stroke-linecap="round"/>
+    <path d="M146 23L185 39L120 176L83 210L80 160Z" fill="#e3fb40" stroke-width="7"/>
+    <path d="M146 23L185 39L173 65L134 49Z" fill="#ff458d" stroke-width="5"/>
+    <path d="M80 160L120 176L83 210Z" fill="#fff8df" stroke-width="6"/>
+    <path d="M82 185L99 192L83 210ZM152 60L102 166" stroke-width="5"/>
+  </g>
+</svg>

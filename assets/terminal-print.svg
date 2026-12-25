@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 220">
+  <defs>
+    <pattern id="scan" width="6" height="6" patternUnits="userSpaceOnUse">
+      <path d="M0 1h6" stroke="#364444" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <g transform="rotate(8 120 110)" stroke="#181819" stroke-linejoin="round">
+    <path d="m17 43 46-21 153 12 1 124-34 17 18 18-44 10-133-10 21-24-26-2Z" stroke="#fff8df" stroke-width="13" fill="#fff8df"/>
+    <path d="m17 43 46-21 153 12 1 124-41 19-157-10Z" fill="#181819" stroke-width="5"/>
+    <path d="m17 43 46-21 153 12-42 16Z" fill="#fff8df" stroke-width="5"/>
+    <path d="m17 43 157 7 2 127-157-10Z" fill="#fff8df" stroke-width="6"/>
+    <path d="m186 67 22-10m-22 20 22-10m-22 20 22-10m-22 20 22-10" stroke="#fff8df" stroke-width="3"/>
+    <path id="screen" d="M35 61Q96 57 156 68l2 70q-56 5-122-5Z" stroke-width="8" fill="#17171a"/>
+    <use href="#screen" fill="url(#scan)" stroke="none"/>
+    <path d="m56 78 26 20-26 16m39-3 37 2" fill="none" stroke="#e3fb40" stroke-width="9"/>
+    <path d="m34 148 50 4m54 3 18 1" stroke-width="6"/>
+    <path d="m48 169 128 8 24 17-43 9-133-10Z" fill="#fff8df" stroke-width="5"/>
+    <path d="m50 177 128 8m-139 0 128 8" stroke-width="4" stroke-dasharray="8 3"/>
+    <path d="m164 10 7 22 22-4-17 16 10 23-20-14-18 13 7-20-19-12 22 1Z" fill="#60e3e7" stroke-width="4"/>
+  </g>
+</svg>
